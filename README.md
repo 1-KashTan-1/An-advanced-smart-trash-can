@@ -1,0 +1,1 @@
+# An-advanced-smart-trash-can
